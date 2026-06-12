@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_ticket_control_means",
+  "source_file": "Main.sas",
+  "source_blob_sha": "6b238f43aced1084b0a8059ba14351f035c69b96",
+  "source_commit": "2e57a0a63e5076ba04838d42403cf395498e11cc",
+  "tier": "real_data",
+  "notes": "Ticket inspection analysis from Wrocław/Warsaw public transit. Imports CSV with 7 numeric columns encoded as strings, converts them with INPUT(), deletes separator row, runs PROC MEANS. Path rewritten from Windows absolute to ./input/kontrola_biletow.csv; 30-row sample extracted from the 415k-row repo CSV."
+}
